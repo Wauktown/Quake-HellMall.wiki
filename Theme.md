@@ -5,7 +5,7 @@ have the player be on guard or tensed. Maybe add in some jump scares where the p
 
 
 
-Add images of some key textures that helped you decide on your theme.
+
 ![image](https://github.com/user-attachments/assets/5b5de494-4e8a-4b6f-bebd-ef57ff7b8161)
 
 ![image](https://github.com/user-attachments/assets/0059070b-1d1f-4d27-9dfc-1657bfbaf55a)
