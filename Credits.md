@@ -11,3 +11,7 @@ Link: https://www.quaddicted.com/files/wads/doom2textures.zip
 Wad: gyrotex.wad
 
 Link: https://www.quaddicted.com/files/wads/gyrotex.zip
+
+Wad: Ik2k.wad
+
+Link: https://www.quaddicted.com/files/wads/ik2k.zip
