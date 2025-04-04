@@ -30,22 +30,14 @@ Add images of some key textures that helped you decide on your theme.
 
 
 Explain that you tried to answer some of these questions to solidify your theme.
+I have tried to answer some questions that could help make my theme more concrete to the player and also what I want to 
+put in my level to portray it as well.
 
-List the at least five of questions and their answers:
 
-From [Dungeon WorldLinks to an external site.](https://a-dungeon-world.fandom.com/wiki/Discern_Realities):
 
-Where is this place in the world?
-What happened here recently?
-What is about to happen?
-What should the player be on the lookout for?
-What here is powerful or valuable?
-Who’s really in control here?
-What here is not what it appears to be?
-From [Level Design for CombatLinks to an external site.](https://www.nextleveldesign.org/index.php?/content/nld-originals/level-design-for-combat-part-2-max-pears-r163/):
+What happened here recently? - A demon invasion.
+What is about to happen? - The mall is going to be overwhelmed with demons and they will have to navigate the area to escape. 
+What should the player be on the lookout for? - The player should be on the lookout for keys, weapons, health, armor.
+What here is powerful or valuable? - The most powerful is the rocket launcher which will be introduced to the player later on in the level.
+What rooms do this area normally contain? - They contain health, ammo, weapons, enemies.
 
-What rooms do this area normally contain? 
-[Where is the toilet?Links to an external site.](https://www.nextleveldesign.org/index.php?/content/articles/do-your-research-where%E2%80%99s-the-toilet-max-pears-r37/)
-How do people interact with this location before the player arrives?
-How does it connect to other spaces? 
-What is its architectural style?
