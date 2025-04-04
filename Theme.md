@@ -16,6 +16,9 @@ Add images of some key textures that helped you decide on your theme.
 
 ![image](https://github.com/user-attachments/assets/8ff19c88-5c75-4d17-bbca-b227c5446518)
 
+![image](https://github.com/user-attachments/assets/8a30b498-f5ab-43e6-aa37-e72bfbce2ab7)
+
+
 
 
 
