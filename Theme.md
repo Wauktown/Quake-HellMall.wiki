@@ -1,14 +1,9 @@
 I have researched my wads to come up with ideas on what themes I want and that is to have a mall
-that the player is in and hell decides to invade and the player has to battle it out with the demons to reach the portal or exit.
-And I want the player to feel anxious and tense because I will have bright lighting in some areas and others I will have darker areas to 
-have the player be on guard or tensed.
+that the player is in, and hell decides to invade and the player has to battle it out with the demons to reach the portal or exit.
+And I want the player to feel anxious and tense because I will have bright lighting in some areas and others, I will have darker areas to 
+have the player be on guard or tensed. Maybe add in some jump scares where the player thinks they are safe, and they get attacked.
 
-Also, think about gameplay related themes
 
-1. I want the player to feel like a hero!
-2. I want the player to feel anxious and tense.
-3. I want the player to feel terrified!
-4. I want the player to feel clever.
 
 Add images of some key textures that helped you decide on your theme.
 
