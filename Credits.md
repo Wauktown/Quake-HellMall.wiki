@@ -15,3 +15,8 @@ Link: https://www.quaddicted.com/files/wads/gyrotex.zip
 Wad: Ik2k.wad
 
 Link: https://www.quaddicted.com/files/wads/ik2k.zip
+
+Wad: htic2.zip
+
+Link: https://www.quaddicted.com/files/wads/htic2.zip
+
