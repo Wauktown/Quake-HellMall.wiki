@@ -36,8 +36,12 @@ put in my level to portray it as well. And also to think about the setting I am 
 
 
 What happened here recently? - A demon invasion.
+
 What is about to happen? - The mall is going to be overwhelmed with demons and they will have to navigate the area to escape. 
+
 What should the player be on the lookout for? - The player should be on the lookout for keys, weapons, health, armor.
+
 What here is powerful or valuable? - The most powerful is the rocket launcher which will be introduced to the player later on in the level.
+
 What rooms do this area normally contain? - They contain health, ammo, weapons, enemies.
 
