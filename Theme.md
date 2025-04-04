@@ -8,6 +8,7 @@ Also, think about gameplay related themes
 4. I want the player to feel clever.
 
 Add images of some key textures that helped you decide on your theme.
+![image](https://github.com/user-attachments/assets/55650f67-8728-4f77-9232-14314a5a0e2f)
 ![image](https://github.com/user-attachments/assets/abb4bffd-4428-424b-94f4-4b3318541d90)
 ![image](https://github.com/user-attachments/assets/3611939f-03b9-49d0-a049-65d1d5ced34b)
 
