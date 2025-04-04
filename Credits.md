@@ -16,6 +16,10 @@ Wad: Ik2k.wad
 
 Link: https://www.quaddicted.com/files/wads/ik2k.zip
 
+Wad: Liquids.zip
+
+Link: https://www.quaddicted.com/files/wads/liquids.zip
+
 Wad: htic2.zip
 
 Link: https://www.quaddicted.com/files/wads/htic2.zip
