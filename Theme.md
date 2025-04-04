@@ -1,4 +1,6 @@
 Explain that you researched wads to help determine your theme.
+I have researched my wads to come up with ideas on what themes I want and that is to have a mall
+that the player is in and hell decides to invade and the player has to battle it out with the demons to reach the portal or exit
 
 Also, think about gameplay related themes
 
