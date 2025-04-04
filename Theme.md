@@ -37,7 +37,7 @@ put in my level to portray it as well. And also to think about the setting I am 
 
 What happened here recently? - A demon invasion.
 
-What is about to happen? - The mall is going to be overwhelmed with demons and they will have to navigate the area to escape. 
+What is about to happen? - The mall is going to be overwhelmed with demons and they will have to navigate the area to find the exit. 
 
 What should the player be on the lookout for? - The player should be on the lookout for keys, weapons, health, armor.
 
