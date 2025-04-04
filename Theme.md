@@ -1,5 +1,7 @@
 I have researched my wads to come up with ideas on what themes I want and that is to have a mall
 that the player is in and hell decides to invade and the player has to battle it out with the demons to reach the portal or exit.
+And I want the player to feel anxious and tense because I will have bright lighting in some areas and others I will have darker areas to 
+have the player be on guard or tensed.
 
 Also, think about gameplay related themes
 
