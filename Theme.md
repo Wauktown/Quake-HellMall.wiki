@@ -29,9 +29,9 @@ Add images of some key textures that helped you decide on your theme.
 
 
 
-Explain that you tried to answer some of these questions to solidify your theme.
+
 I have tried to answer some questions that could help make my theme more concrete to the player and also what I want to 
-put in my level to portray it as well.
+put in my level to portray it as well. And also to think about the setting I am shooting for in this map.
 
 
 
