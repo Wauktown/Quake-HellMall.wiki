@@ -1,5 +1,6 @@
 # Real World References
-
+The first two images are for me to see how my layout will be and taking inspiration from how a mall
+is constructed such as the stores, Pillers, seats. 
 ![image](https://github.com/user-attachments/assets/55650f67-8728-4f77-9232-14314a5a0e2f)
 ![image](https://github.com/user-attachments/assets/abb4bffd-4428-424b-94f4-4b3318541d90)
 ![image](https://github.com/user-attachments/assets/3611939f-03b9-49d0-a049-65d1d5ced34b)
