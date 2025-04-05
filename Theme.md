@@ -1,3 +1,4 @@
+# Researched Wads
 I have researched my wads to come up with ideas on what themes I want and that is to have a mall
 that the player is in, and hell decides to invade and the player has to battle it out with the demons to reach the portal or exit.
 And I want the player to feel anxious and tense because I will have bright lighting in some areas and others, I will have darker areas to 
@@ -28,7 +29,7 @@ have the player be on guard or tensed. Maybe add in some jump scares where the p
 
 
 
-
+# Answered Questions
 
 I have tried to answer some questions that could help make my theme more concrete to the player and also what I want to 
 put in my level to portray it as well. And also to think about the setting I am shooting for in this map.
