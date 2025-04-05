@@ -66,3 +66,7 @@ The player will use the teleporter in the storage and travel to hell the player 
 Corrupted Mall Section
 
 The player will spawn in the area where they are introduced to the final boss of the level and once they defeat the boss then they can leave the level.
+
+
+
+## Bubble Diagram
