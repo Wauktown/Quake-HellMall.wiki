@@ -1,6 +1,6 @@
 # Real World References
 The first two images are for me to see how my layout will be and taking inspiration from how a mall
-is constructed such as the stores, Pillers, seats. 
+is constructed such as the stores, Pillers, seats. The third image is an overview of how I may want the layout to be with it either shorten or extended depending on which route I want to take or which stores I will place in certain areas like a gun store for the player to pick up a new weapon or maybe a pharmacist to get health just some ideas. For the final images I want to have it that the player fights through the demons and collects enough weapons to bring the fight to them I will have the player go to the their world via portal and the player will have to fight the boss to end the level. The last image is a 
 ![image](https://github.com/user-attachments/assets/55650f67-8728-4f77-9232-14314a5a0e2f)
 ![image](https://github.com/user-attachments/assets/abb4bffd-4428-424b-94f4-4b3318541d90)
 ![image](https://github.com/user-attachments/assets/3611939f-03b9-49d0-a049-65d1d5ced34b)
