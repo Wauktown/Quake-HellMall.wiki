@@ -71,4 +71,6 @@ The player will spawn in the area where they are introduced to the final boss of
 
 ## Bubble Diagram
 
+The bubble diagram shows the progression through your map, highlighting key areas and the path the player will take
+
 <img width="680" alt="BubbleDiagram" src="https://github.com/user-attachments/assets/4fdff0a9-71bb-460f-a412-764044ad2745" />
