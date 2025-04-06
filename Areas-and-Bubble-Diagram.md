@@ -70,3 +70,5 @@ The player will spawn in the area where they are introduced to the final boss of
 
 
 ## Bubble Diagram
+
+<img width="680" alt="BubbleDiagram" src="https://github.com/user-attachments/assets/4fdff0a9-71bb-460f-a412-764044ad2745" />
