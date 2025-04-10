@@ -16,6 +16,15 @@ Wad: Ik2k.wad
 
 Link: https://www.quaddicted.com/files/wads/ik2k.zip
 
+Wad: ubiLight
+
+Link: https://ubiquitousgame.wordpress.com/2018/10/12/quake-texture-packs/
+
+
+Wad: ubiBase
+
+Link: https://ubiquitousgame.wordpress.com/2018/10/12/quake-texture-packs/
+
 Wad: Liquids.zip
 
 Link: https://www.quaddicted.com/files/wads/liquids.zip
