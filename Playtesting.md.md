@@ -2,6 +2,6 @@ I wanted to have this page to show playtesting of my level and to see how I made
 
 # PlayTest 1: 4/30/2025
 
-[SinglePlayTest_1.pdf](https://github.com/user-attachments/files/19986575/SinglePlayTest_1.pdf)
+[Playtest 1](file:///C:/Users/chris/Downloads/SinglePlayTest_1.pdf)
 
 # Summary Of Takeaways:
