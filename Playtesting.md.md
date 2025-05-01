@@ -5,7 +5,7 @@ I wanted to have this page to show playtesting of my level and to see how I made
 [SinglePlayTest_1.pdf](https://github.com/user-attachments/files/19986639/SinglePlayTest_1.pdf)
 
 # Summary Of Takeaways:
-* To use less textures.
-* To change the end level boss because it's too hard.
-* One of the buttons is facing away from the door fix it.
-* Lower the enemy difficulty. 
+* To use less textures. 1 priority 
+* To change the end level boss because it's too hard. 3 priority
+* One of the buttons is facing away from the door fix it. 4 priority
+* Lower the enemy difficulty. 2 priority
