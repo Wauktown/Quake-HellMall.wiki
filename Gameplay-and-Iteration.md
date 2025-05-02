@@ -1,3 +1,4 @@
+# Video and Design Process:
 [Iteration from playtest](https://youtu.be/tb4I3ttFti0)
 
 My process was to label everything that needed to get fix ASAP and things that could wait if it was no big deal. Then I would handle the small parts for this case it was the textures which was small and the buttons that needed to be fix. But what I am most proud of is my middle section where you have to takeout the ogre and the 2 wizrads to progress. I got to play with the Trigger_Counter to see how it works and I have used this in three places in my map. But the most challenge part of making this level was the weapon placements and the enemy placements. 
