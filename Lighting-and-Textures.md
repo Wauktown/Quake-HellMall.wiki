@@ -1,3 +1,4 @@
+# Design Process:
 My process would be to take one small section of my map and going room by room lighting it. I would mess with the wait times and the intensity of the light to achieve the light that I would want to have in the map. Like having a spotlight for the weapon, the player has to get or having the areas the player is supposed to go be more lit then other areas. 
 
 
