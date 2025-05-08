@@ -12,3 +12,11 @@ After:
 <img width="994" alt="image" src="https://github.com/user-attachments/assets/265dfeb5-c298-4492-bb09-0692b0369391" />
 
 With this section of the map the player would come out of the teleport and be ambushed by 5 enemies and during the playtest it was to hard for the player to pass through to the boss. So I took it down to 2 enemies and the pillars offer some cover when the player spawns so they are not shot on sight. 
+
+
+# Second Iteration:
+Before:
+<img width="1007" alt="image" src="https://github.com/user-attachments/assets/5b5edd68-7940-44a6-abb0-181ae56d2fcd" />
+After: 
+<img width="1001" alt="image" src="https://github.com/user-attachments/assets/ef300fdc-15cf-4cd7-9101-233599944642" />
+
