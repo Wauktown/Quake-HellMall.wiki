@@ -5,7 +5,11 @@ I am currently in the playtesting phase to identify areas that need iteration an
 # Data Visualization: 
 
 ## Playtest 1:
+<img width="652" alt="image" src="https://github.com/user-attachments/assets/0c043013-a9d9-4e09-80ee-8d6e308bc4d6" />
+<img width="569" alt="image" src="https://github.com/user-attachments/assets/9e58eb86-9b5d-4d49-af1c-14c5980462b9" />
 
 
 
 ## Playtest 2:
+<img width="650" alt="image" src="https://github.com/user-attachments/assets/d2845814-7a1f-4d67-8b46-8ff62f7afffc" />
+<img width="589" alt="image" src="https://github.com/user-attachments/assets/2334930d-42fd-4c74-b33e-dc6ae9ff0d1d" />
