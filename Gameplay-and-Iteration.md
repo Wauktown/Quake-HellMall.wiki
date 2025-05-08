@@ -20,3 +20,4 @@ Before:
 After: 
 <img width="1001" alt="image" src="https://github.com/user-attachments/assets/ef300fdc-15cf-4cd7-9101-233599944642" />
 
+This is the end/boss section of the end and during the second playtest people said it was good with the one enemy boss but people wanted to have a bit of challange.
