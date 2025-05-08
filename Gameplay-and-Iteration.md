@@ -4,6 +4,11 @@
 My process was to label everything that needed to get fix ASAP and things that could wait if it was no big deal. Then I would handle the small parts for this case it was the textures which was small and the buttons that needed to be fix. But what I am most proud of is my middle section where you have to takeout the ogre and the 2 wizrads to progress. I got to play with the Trigger_Counter to see how it works and I have used this in three places in my map. But the most challenge part of making this level was the weapon placements and the enemy placements. 
 
 # Iteration:
+Before: 
+<img width="1008" alt="image" src="https://github.com/user-attachments/assets/19dee4b5-2b6e-4e3e-b244-da4c8e41731a" />
+
+
+After:
 <img width="994" alt="image" src="https://github.com/user-attachments/assets/265dfeb5-c298-4492-bb09-0692b0369391" />
 
 With this section of the map the player would come out of the teleport and be ambushed by 5 enemies and during the playtest it was to hard for the player to pass through to the boss. So I took it down to 2 enemies and the pillars offer some cover when the player spawns so they are not shot on sight. 
