@@ -27,3 +27,4 @@ The data that is being shown indicates that during the first playtest my end bos
 
 
 ## Iteration ideas
+(priority 1) I would add in maybe one to two more enemies to the boss room to have a bit more of an challenge. (priority 2) And I will check the lava section to make sure the player will not fall in unless they jump into it. (priority 3) Take a look at the silver key area and add a door that will come down to block off the way they came in so they have only one way to go.
