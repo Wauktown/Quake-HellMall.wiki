@@ -13,3 +13,6 @@ Here is the starting area named the storage room and I tried to make this theme 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/463722d5-a47a-4ff2-b6d3-35982e386f0a" />
 
 In this room is the middle section of the map and I wanted to guide the player using lighting the brighter the area should tell the player to go this way. Because other rooms they find later will be darker because they will go and discover other areas.
+
+# Ideas:
+Some props that I added was some boxes and the lights, ramp that you normally find in malls and some I added because they could be in a mall. I added in zombies because they could be like infected people and knights so they could be a mutated zombie and finally with ogres to be the captains of the demons. The section before the boss I have modified because people didn't like it would spawn you in a close quarter with no cover so to fix it I removed three enemies to not make it as hard.
