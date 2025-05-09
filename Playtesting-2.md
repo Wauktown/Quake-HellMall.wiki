@@ -17,3 +17,9 @@ I am currently in the playtesting phase to identify areas that need iteration an
 
 # Summary of Data
 The data that is being shown indicates that during the first playtest my end boss section was too hard to get through and in the second playtest I changed the monster difficulty and players enjoyed it but the drop off was they wanted a bigger challenge then just one enemy being the boss this is something I will be looking into.
+
+
+## Key takeaways
+* The difficulty is good
+* Check the lava section 
+* Mess around with the boss encounter
