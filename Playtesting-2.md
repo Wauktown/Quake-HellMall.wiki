@@ -26,4 +26,4 @@ The data that is being shown indicates that during the first playtest my end bos
 * Textures are good and not overwhelming 
 
 
-## # Iteration ideas
+## Iteration ideas
