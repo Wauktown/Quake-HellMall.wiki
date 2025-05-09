@@ -12,5 +12,5 @@ Here is the starting area named the storage room and I tried to make this theme 
 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/463722d5-a47a-4ff2-b6d3-35982e386f0a" />
 
-In this room is the middle section of the map and I wanted to guide the player using lighting the brighter the area should tell the player to go this way. Because other rooms they find later will be darker because they will go and discover other areas.
+In this room is the middle section of the map I wanted to have the player feel like they are in the middle section of the mall because I normally see ramps like this at malls that break off to 3 sections. And I wanted to guide the player using lighting the brighter the area should tell the player to go this way. Because other rooms they find later will be darker because they will go and discover other areas.
 
