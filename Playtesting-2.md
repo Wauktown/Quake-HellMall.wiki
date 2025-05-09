@@ -13,3 +13,6 @@ I am currently in the playtesting phase to identify areas that need iteration an
 ## Playtest 2:
 <img width="650" alt="image" src="https://github.com/user-attachments/assets/d2845814-7a1f-4d67-8b46-8ff62f7afffc" />
 <img width="589" alt="image" src="https://github.com/user-attachments/assets/2334930d-42fd-4c74-b33e-dc6ae9ff0d1d" />
+
+
+# Summary of Data
