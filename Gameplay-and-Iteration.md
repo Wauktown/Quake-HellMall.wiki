@@ -21,3 +21,6 @@ After:
 <img width="1001" alt="image" src="https://github.com/user-attachments/assets/ef300fdc-15cf-4cd7-9101-233599944642" />
 
 This is the end/boss section of the end and during the second playtest people said it was good with the one enemy boss, but people wanted to have a bit of challenge. So I added some more enemies that are not the hardest in the game but the player will have to use the rafters that I added in the area to have higher ground for the player.
+
+# Ideas:
+Some props that I added was some boxes and the lights, ramp that you normally find in malls and some I added because they could be in a mall. I added in zombies because they could be like infected people and knights so they could be a mutated zombie and finally with ogres to be the captains of the demons. The section before the boss I have modified because people didn't like it would spawn you in a close quarter with no cover so to fix it I removed three enemies to not make it as hard. But the wow moment I had was working with my lights to make it show they player which way they should go if they ever got lost just follow the brightest lights.
