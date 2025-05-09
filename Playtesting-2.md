@@ -23,3 +23,4 @@ The data that is being shown indicates that during the first playtest my end bos
 * The difficulty is good
 * Check the lava section 
 * Mess around with the boss encounter
+* Textures are good and not overwhelming 
