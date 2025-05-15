@@ -1,1 +1,3 @@
-The map has been finalized and if anyone would like to play it for themselves please head on over to the [Releases](https://github.com/Wauktown/Quake-HellMall/releases/tag/v1.0.0)
+The map has been finalized and if anyone would like to play it for themselves please head on over to the [Releases](https://github.com/Wauktown/Quake-HellMall/releases/tag/v1.0.0) to get the bsp file to run it. And if you would like to see how the map looks before you play it for yourselves here is a video showcasing it.
+
+[![Watch the video](https://img.youtube.com/vi/zRB8irgVQZc/maxresdefault.jpg)](https://youtu.be/zRB8irgVQZc)
