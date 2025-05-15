@@ -1,0 +1,1 @@
+The map has been finalized and if anyone would like to play it for themselves please head on over to the [Releases](https://github.com/Wauktown/Quake-HellMall/releases/tag/v1.0.0)
